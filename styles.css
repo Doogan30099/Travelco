@@ -1,0 +1,48 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color:lightgray;
+  padding: 1rem 2rem;
+}
+.nav-links {
+   
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.button {
+    margin: 10px;
+    font-size: 1rem;
+    position: absolute;
+    top: 5%;
+    opacity: 0.6;
+    padding: 10px;
+    border-radius: 20%;
+    box-shadow: rgb(0, 0, 0) 5px 5px 15px 5px;
+    
+}
+.button a {
+    text-decoration: none;
+    
+}
+
+
+main  {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+.card:hover {
+  transform: scale(1.05);
+  transition: transform 0.3s;
+}
+
